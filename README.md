@@ -130,17 +130,17 @@ v2ray订阅链接:
 
 https://tglaoshiji.github.io/nodeshare/clash.yaml
 
-https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261230.txt 
+https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261231.txt 
 
 clash订阅链接：
 
 https://tglaoshiji.github.io/nodeshare/v2ray.txt
 
-https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261230.yaml
+https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261231.yaml
 
 sing-box订阅链接: 
 
- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261230.json 
+ https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261231.json 
 
 ### 高速机场推荐3
 
